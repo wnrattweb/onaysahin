@@ -583,6 +583,16 @@ button {
   margin: 22px 0 0;
 }
 
+.about-copy .text-link {
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.about-copy .text-link::after {
+  content: "↗" / "";
+}
+
 .about-card,
 .platform-card,
 .social-card,
