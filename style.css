@@ -451,6 +451,10 @@ button {
   bottom: 30px;
 }
 
+#icerik {
+  overflow-x: clip;
+}
+
 .ambient {
   position: absolute;
   z-index: -2;

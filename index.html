@@ -56,6 +56,8 @@
     }]
   }
   </script>
+<link rel="stylesheet" href="privacy-assets/privacy.css">
+<script defer src="privacy-assets/privacy.js" data-analytics="true" data-external="true" data-cookie-policy="cerez-politikasi.html"></script>
 </head>
 <body>
   <!--
@@ -258,7 +260,14 @@
 
         <div class="video-card reveal">
           <div class="video-frame">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/T6wbun1gpMs?si=oIfQAmtGI4-hKRBR" title="Onay Şahin - Kalem Çektim" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            <div class="privacy-placeholder" data-privacy-placeholder>
+              <p>Bu videoyu sitede oynatmak için YouTube’a izin verin.</p>
+              <div class="privacy-video-actions">
+                <button class="privacy-button" type="button" data-privacy-load>Video tercihleri</button>
+                <a href="https://www.youtube.com/watch?v=T6wbun1gpMs" target="_blank" rel="noopener noreferrer">YouTube’da izle</a>
+              </div>
+            </div>
+            <iframe width="560" height="315" data-privacy-src="https://www.youtube-nocookie.com/embed/T6wbun1gpMs" title="Onay Şahin - Kalem Çektim" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen hidden></iframe>
           </div>
           <div class="video-caption">
             <strong>Öne çıkan video</strong>
@@ -307,6 +316,7 @@
           <p>
             Konser organizasyonu, basın talepleri, dijital yayın ve resmi iletişim için aşağıdaki kanalları kullanabilirsiniz.
           </p>
+          <p class="contact-privacy">İletişim bilgilerinizin nasıl işlendiğini <a href="kvkk.html#contact-data">KVKK Aydınlatma Metni</a> açıklıyor.</p>
         </div>
 
         <div class="contact-card reveal">
@@ -340,19 +350,37 @@
       </div>
       <p class="copyright">© <span data-year></span> Onay Şahin. Tüm hakları saklıdır.</p>
     </div>
+    <div class="container">
+<nav class="privacy-links" aria-label="Gizlilik">
+  <a href="kvkk.html">KVKK Aydınlatma Metni</a>
+  <a href="cerez-politikasi.html">Çerez Politikası</a>
+  <a href="cerez-politikasi.html#preferences" data-privacy-settings>Çerez Tercihleri</a>
+  <a href="privacy.html" hreflang="en" lang="en">Privacy Notice (English)</a>
+</nav>
+    </div>
   </footer>
 
   <button class="to-top" type="button" data-to-top aria-label="Sayfanın başına dön">↑</button>
 
   <script src="script.js" defer></script>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-2GFNQ7MMQ3"></script>
-<script>
+  <!-- Optional analytics activates only after consent. -->
+<script type="text/plain" data-privacy-category="analytics">
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
   gtag('js', new Date());
-
-  gtag('config', 'G-2GFNQ7MMQ3');
+  gtag('config', 'G-2GFNQ7MMQ3', {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false,
+    cookie_expires: 15552000,
+    cookie_update: false
+  });
 </script>
+<script type="text/plain" data-privacy-category="analytics" data-privacy-src="https://www.googletagmanager.com/gtag/js?id=G-2GFNQ7MMQ3"></script>
 </body>
 </html>
